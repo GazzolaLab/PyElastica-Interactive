@@ -1,0 +1,24 @@
+[project]
+name = "pyelastica-interactive"
+version = "0.1.0"
+description = "Interactive dashboards of PyElastica simulations, built with SVT."
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "markdown-it-py>=3",
+    "numpy>=1.24",
+    "plotly>=5.0",
+    "svt",
+]
+
+[dependency-groups]
+dev = ["black>=22.3.0", "pytest>=7.1.2"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+svt = { git = "https://github.com/Ali-7800/SVT.git", rev = "dec270a0a18f9fa01cf1fc84b087061e17116e6f" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

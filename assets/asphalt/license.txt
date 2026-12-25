@@ -1,0 +1,10 @@
+Model Information:
+* title:	Cracked asphalt with gravel low poly - free
+* source:	https://sketchfab.com/3d-models/cracked-asphalt-with-gravel-low-poly-free-13cd8e2f9e3245749980e46d58b6db8c
+* author:	B. Scans
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+Changes: converted from the .obj file in https://github.com/GazzolaLab/SnakeLearning to glTF, and the color texture scaled from 8192 to 4096 pixels.

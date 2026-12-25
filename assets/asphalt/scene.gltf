@@ -1,0 +1,118 @@
+{
+ "asset": {
+  "version": "2.0",
+  "copyright": "Based on 'Cracked asphalt with gravel low poly - free' by B. Scans, CC BY 4.0"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0
+  }
+ ],
+ "meshes": [
+  {
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0
+   }
+  }
+ ],
+ "textures": [
+  {
+   "source": 0
+  }
+ ],
+ "images": [
+  {
+   "uri": "textures/baseColor.jpg"
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "scene.bin",
+   "byteLength": 145456
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 43296
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 43296,
+   "byteLength": 43296
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 86592,
+   "byteLength": 28864
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 115456,
+   "byteLength": 30000
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 3608,
+   "type": "VEC3",
+   "min": [
+    -12.369150161743164,
+    0.3185429871082306,
+    -23.01683235168457
+   ],
+   "max": [
+    6.89410400390625,
+    0.6781589984893799,
+    3.452260971069336
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 3608,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 3608,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 15000,
+   "type": "SCALAR"
+  }
+ ]
+}

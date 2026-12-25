@@ -1,0 +1,3 @@
+/* Added to SVT's dashboard.css, which build.py copies here */
+nav { padding: 16px 24px 0; }
+nav a { color: #5146ab; }

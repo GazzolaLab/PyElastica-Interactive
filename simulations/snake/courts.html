@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heterogeneous Surfaces</title>
+<link rel="stylesheet" href="../../assets/dashboard/dashboard.css">
+<link rel="stylesheet" href="../../assets/dashboard/site.css">
+<script src="../../assets/dashboard/plotly.min.js"></script>
+<script src="../../assets/dashboard/dashboard.js"></script>
+</head>
+<body>
+<nav><a href="../../index.html">All simulations</a></nav>
+<main class="svt-dashboard"><h1>Heterogeneous Surfaces</h1>
+<div class="svt-grid"><section class="svt-panel" style="--svt-width: 12"><p>Each court has regions with anisotropic and with isotropic friction. In every court, five snakes start at the center and head for the black target. The first one switches between the two policies that were learned on homogeneous surfaces: it uses the isotropic one while H₁, the lateral force that it senses, is below 0.375 N. The other four follow a policy that was learned from scratch on one of the courts, so one of them is on its own court, and three are not.</p>
+<p>The policy switch reaches the target in every court. The policies that were learned from scratch reach it in some courts only.</p>
+<p>Each snake stops once its head is within 0.3 snake lengths of the target, or after 80 s. The snakes are separate simulations, shown together. Play one court and the others follow. The grid lines are one snake length (0.8 m) apart, and the snakes are drawn twice as thick as they are.</p>
+<p>This is the case of Figure 3 in <a href="https://doi.org/10.1002/advs.79286">Zhang et al., <em>Soft Snakes in Complex Three-Dimensional Environments</em>, Advanced Science (2026)</a>.</p>
+</section>
+<section class="svt-panel" style="--svt-width: 12"><div><span style="margin-right: 24px"><span style="display: inline-block; width: 24px; height: 6px; border-radius: 3px; margin-right: 8px; vertical-align: middle; background: #4a5fc1"></span>
+Policy switch</span>
+<span style="margin-right: 24px"><span style="display: inline-block; width: 24px; height: 6px; border-radius: 3px; margin-right: 8px; vertical-align: middle; background: #c8323c"></span>
+Learned on court I</span>
+<span style="margin-right: 24px"><span style="display: inline-block; width: 24px; height: 6px; border-radius: 3px; margin-right: 8px; vertical-align: middle; background: #e08a1e"></span>
+Learned on court II</span>
+<span style="margin-right: 24px"><span style="display: inline-block; width: 24px; height: 6px; border-radius: 3px; margin-right: 8px; vertical-align: middle; background: #1a9988"></span>
+Learned on court III</span>
+<span style="margin-right: 24px"><span style="display: inline-block; width: 24px; height: 6px; border-radius: 3px; margin-right: 8px; vertical-align: middle; background: #9c4fb0"></span>
+Learned on court IV</span></div></section>
+<section class="svt-panel" style="--svt-width: 12"><div><span style="margin-right: 24px"><span style="display: inline-block; width: 24px; height: 6px; border-radius: 3px; margin-right: 8px; vertical-align: middle; background: #cdd0d6"></span>
+Anisotropic friction</span>
+<span style="margin-right: 24px"><span style="display: inline-block; width: 24px; height: 6px; border-radius: 3px; margin-right: 8px; vertical-align: middle; background: #e6dc9a"></span>
+Isotropic friction</span></div></section>
+<section class="svt-panel" style="--svt-width: 6"><h2>Court I</h2>
+<iframe class="svt-scene" src="courts_files/0.html" style="height: 620px" title="Court I"></iframe></section>
+<section class="svt-panel" style="--svt-width: 6"><h2>Court II</h2>
+<iframe class="svt-scene" src="courts_files/1.html" style="height: 620px" title="Court II"></iframe></section>
+<section class="svt-panel" style="--svt-width: 6"><h2>Court III</h2>
+<iframe class="svt-scene" src="courts_files/2.html" style="height: 620px" title="Court III"></iframe></section>
+<section class="svt-panel" style="--svt-width: 6"><h2>Court IV</h2>
+<iframe class="svt-scene" src="courts_files/3.html" style="height: 620px" title="Court IV"></iframe></section></div></main>
+</body>
+</html>
